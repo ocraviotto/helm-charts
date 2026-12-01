@@ -252,7 +252,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
 
       - name: Ensure documentation is updated
-        uses: docker://jnorwood/helm-docs:v1.14.2
+        uses: docker://jnorwood/helm-docs:v1.15.1
 
       - name: Ensure charts list is up-to-date too
         run: |
