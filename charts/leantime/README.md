@@ -215,7 +215,7 @@ Make sure to check it out if intending on a more serious use of Leantime.
 | image.pullPolicy | string | `"Always"` | This sets the pull policy for images. Leantime tags are mutable: upstream rebuilt the `3.12.0` tag in place on 2026-10-21 to ship PHP 8.4.27 for CVE-2026-109618 / CVE-2026-109619. Keep `Always` for tag-based installs so nodes do not keep a cached image. For air-gapped or Docker Hub rate-limited environments, mirror the image and pin `image.digest`; that also permits `IfNotPresent`. |
 | image.registry | string | `"docker.io"` | Set to allow to easily change registry and in our case, mainly to support renovate regular expressions (not required for the Docker hub). |
 | image.repository | string | `"leantime/leantime"` | We use the upstream leantime image by default. Images are built from <https://github.com/Leantime/leantime/tree/master/.docker>. |
-| image.tag | string |  value of chart appVersion | Used to override the image tag. |
+| image.tag | string | value of chart appVersion | Used to override the image tag. |
 | imagePullSecrets | list | `[]` | This is for the secrets for pulling an image from a private repository more information can be found here: <https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/> |
 | ingress.annotations | object | `{}` |  |
 | ingress.className | string | `""` |  |
