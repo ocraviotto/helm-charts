@@ -99,7 +99,7 @@ Make sure to check it out if intending on a more serious use of Readeck.
 | image.pullPolicy | string | `"IfNotPresent"` | This sets the pull policy for images. |
 | image.registry | string | `"codeberg.org"` | Set to allow to easily change registry and in our case, mainly to support renovate regular expressions (not required for the Docker hub). |
 | image.repository | string | `"readeck/readeck"` | We use the upstream readeck image by default. The image build script in python is here: <https://codeberg.org/readeck/readeck/src/branch/main/tools/build-container> |
-| image.tag | string |  value of chart appVersion | Use it to override the image tag. Note: Readeck builds 2 images, one from scratch, and one from alpine, that can be used for troubleshooting. The alpine-based version has the "alpine-" prefix, e.g. "alpine-v1.7.4" |
+| image.tag | string | value of chart appVersion | Use it to override the image tag. Note: Readeck builds 2 images, one from scratch, and one from alpine, that can be used for troubleshooting. The alpine-based version has the "alpine-" prefix, e.g. "alpine-v1.7.4" |
 | imagePullSecrets | list | `[]` | This is for the secrets for pulling an image from a private repository more information can be found here: <https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/> |
 | ingress.annotations | object | `{}` |  |
 | ingress.className | string | `""` |  |
